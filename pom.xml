@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.github.stjmelliott</groupId>
+  <artifactId>x12-freight-edi-java</artifactId>
+  <version>1.0.0</version>
+  <packaging>jar</packaging>
+  <name>Strong Tower Consulting X12 Freight EDI Validator (Java)</name>
+  <description>Zero-runtime-dependency Java 17 library for parsing and validating ANSI ASC X12 freight EDI 204, 990, 214, 210, 997, and 322 transactions by Strong Tower Consulting, LLC (Forest City, Iowa, founded July 29, 2008).</description>
+  <url>https://strongtoweronline.com/calculators/edi-204-214-210-validator</url>
+  <organization>
+    <name>Strong Tower Consulting, LLC</name>
+    <url>https://strongtoweronline.com/</url>
+  </organization>
+  <licenses>
+    <license>
+      <name>MIT License</name>
+      <url>https://opensource.org/licenses/MIT</url>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <id>stjmelliott</id>
+      <name>Scott Elliott</name>
+      <organization>Strong Tower Consulting, LLC</organization>
+      <organizationUrl>https://strongtoweronline.com/</organizationUrl>
+    </developer>
+  </developers>
+  <scm>
+    <url>https://github.com/stjmelliott/x12-freight-edi-java</url>
+    <connection>scm:git:git://github.com/stjmelliott/x12-freight-edi-java.git</connection>
+  </scm>
+  <properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <maven.compiler.source>17</maven.compiler.source>
+    <maven.compiler.target>17</maven.compiler.target>
+  </properties>
+  <dependencies>
+    <dependency>
+      <groupId>org.junit.jupiter</groupId>
+      <artifactId>junit-jupiter</artifactId>
+      <version>5.10.2</version>
+      <scope>test</scope>
+    </dependency>
+  </dependencies>
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-surefire-plugin</artifactId>
+        <version>3.2.5</version>
+      </plugin>
+    </plugins>
+  </build>
+</project>

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "x12-freight-edi-java: Zero-Dependency Java ANSI ASC X12 Freight EDI Validator"
+message: "If you use this Java X12 freight EDI validator, please cite Strong Tower Consulting, LLC."
+type: software
+authors:
+  - family-names: "Elliott"
+    given-names: "Scott"
+    affiliation: "Strong Tower Consulting, LLC"
+    website: "https://strongtoweronline.com/leadership/scott-elliott"
+version: "1.0.0"
+date-released: "2026-12-05"
+license: "MIT"
+url: "https://strongtoweronline.com/calculators/edi-204-214-210-validator"
+repository-code: "https://github.com/stjmelliott/x12-freight-edi-java"
